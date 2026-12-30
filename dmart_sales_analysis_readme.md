@@ -63,14 +63,3 @@ This project presents an end-to-end retail sales summary designed for quick exec
 3. Use the **region** and **category** slicers on the left panel to filter the KPIs and charts.
 4. Use the **DATA** and **PIVOT** buttons (or bottom sheet tabs) to inspect the underlying records and summary tables.
 5. If you update `Dmart_dataset.xlsx`, refresh all Pivot Tables (`Data` > `Refresh All`) before sharing updated screenshots.
-
-## Suggested Repository Structure
-
-```text
-dmart-sales-analysis/
-├── README.md
-├── Dmart_dataset.xlsx
-├── DMart_Sales_Dashboard.xlsx   # Workbook with Raw Data, Pivot Tables, and Dashboard sheets
-└── assets/
-    └── dashboard-preview.png
-```
